@@ -11,4 +11,8 @@ Welcome to the NUGASAM wiki!
 유저 name 별로도 정렬할 수 있도록 필터 제공
 
 
+축하합니다. 앱이 AdMob에 추가되었습니다.
+com.moon.nugasam
+ca-app-pub-8549606613390169~4634260996
+
 
